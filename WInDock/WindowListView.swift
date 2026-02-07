@@ -106,4 +106,4 @@ struct WindowListView: View {
             wm.refresh()
         }
     }
-}
+
